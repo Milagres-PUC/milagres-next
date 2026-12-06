@@ -1,0 +1,160 @@
+.heroSection {
+  position: relative;
+  min-height: min(85vh, 700px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: var(--primary-white);
+  isolation: isolate;
+}
+
+.bgWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.5));
+  /* Dark overlay gradient */
+  z-index: 1;
+}
+
+.heroContent {
+  padding-bottom: 8rem;
+  padding-top: 6rem;
+}
+
+.heroTitle {
+  color: #FFFFFF;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heroSubtitle {
+  color: #FFFFFF;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.ctaBtn {
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+}
+
+.scholarshipCards {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+}
+
+
+@media (min-width: 768px) {
+  .scholarshipCards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .heroContent {
+    padding-bottom: 10rem;
+  }
+}
+
+.card {
+  padding: 1rem 1.25rem;
+  backdrop-filter: blur(5px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 0.82rem;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.cardRed {
+  background-color: rgba(179, 1, 1, 0.85);
+  /* Primary Red with opacity */
+}
+
+.cardBlue {
+  background-color: rgba(3, 7, 60, 0.85);
+  /* Primary Dark Blue with opacity */
+}
+
+.cardYellow {
+  background-color: rgba(255, 247, 25, 0.85);
+  /* Primary Yellow with opacity */
+  color: var(--text-dark);
+  /* Dark text for yellow card */
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    min-height: 70vh;
+  }
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+}
+
+.announcementBar {
+  background-color: var(--primary-yellow, #fff719);
+  color: #111;
+  padding: 0.5rem 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  font-size: 0.95rem;
+  overflow: hidden;
+}
+
+.marqueeContainer {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.marqueeText {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scrollMarquee 25s linear infinite;
+}
+
+.marqueeText:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollMarquee {
+  0% {
+    transform: translateX(100vw);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.separator {
+  margin: 0 1rem;
+  color: rgba(0, 0, 0, 0.4);
+}

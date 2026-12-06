@@ -1,0 +1,145 @@
+.principalSection {
+  background-color: var(--primary-dark-blue);
+  color: var(--primary-white);
+  padding: 5rem 0;
+  overflow: hidden;
+}
+
+.mobileOnlyTitle {
+  display: none;
+}
+
+.desktopOnlyTitle {
+  display: block;
+}
+
+.principalContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 991px) {
+  .principalContainer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .contentColumn {
+    order: 2;
+  }
+  .imageColumn {
+    order: 1;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .mobileOnlyTitle {
+    display: block;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .desktopOnlyTitle {
+    display: none;
+  }
+  .sectionTitle {
+    font-size: 1.6rem;
+    white-space: nowrap;
+    margin-bottom: 0;
+  }
+  .messageBox {
+    font-size: 0.95rem;
+  }
+  .signature {
+    margin-top: 1rem;
+    padding-right: 0;
+    text-align: center;
+  }
+}
+
+.contentColumn {
+  position: relative;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary-white);
+  margin-bottom: 2rem;
+}
+
+.messageBox {
+  position: relative;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.quoteIconTop {
+  color: var(--primary-yellow);
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+  transform: scaleX(-1); /* Flips the quote icon to face right */
+}
+
+.quoteIconBottom {
+  color: var(--primary-yellow);
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.greeting {
+  font-weight: 600;
+  color: var(--primary-yellow);
+  margin-bottom: 1rem;
+}
+
+.messageBox p {
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+}
+
+.signature {
+  text-align: right;
+  font-weight: 700;
+  margin-top: 2rem;
+  padding-right: 4rem;
+  font-size: 1.1rem;
+}
+
+.imageColumn {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.decorativeBox {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  background-color: var(--primary-yellow);
+  z-index: 1;
+}
+
+.pImg {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 991px) {
+  .decorativeBox {
+    top: -10px;
+    right: -10px;
+  }
+}

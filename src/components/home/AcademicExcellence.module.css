@@ -1,0 +1,157 @@
+.academicSection {
+  background-color: #f9fafc; /* Clean, light institutional background */
+  padding: 5rem 0;
+  color: var(--primary-dark-blue);
+  text-align: center;
+  border-top: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.sectionTitle {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary-dark-blue);
+  margin-bottom: 3.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 1.15rem;
+    white-space: nowrap;
+    margin-bottom: 2.5rem;
+  }
+}
+
+.marqueeContainer {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 2rem; /* Extra padding for the score badges */
+  position: relative;
+}
+
+.marqueeContent {
+  display: flex;
+  width: max-content;
+  animation: scrollMarquee 30s linear infinite;
+}
+
+.marqueeContent:hover {
+  animation-play-state: paused;
+}
+
+.cardSet {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem; /* Match the gap so the loop is perfectly seamless */
+}
+
+@keyframes scrollMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-25%); } /* 4 sets, so 1 set is 25% */
+}
+
+.studentCard {
+  background-color: #e5edf5;
+  color: var(--text-dark);
+  border-radius: 60px 60px 20px 20px; /* Pillow shape from design */
+  padding: 1.5rem 0.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  min-width: 170px;
+  flex-shrink: 0;
+}
+
+.imgWrapper {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin-bottom: 1rem;
+}
+
+.studentImg {
+  border-radius: 50%;
+  border: 3px solid var(--primary-white);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+}
+
+.coloredRing {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: calc(100% + 10px);
+  height: calc(100% + 10px);
+  border-radius: 50%;
+  background: var(--primary-dark-blue); /* Solid blue ring */
+  z-index: 1;
+}
+
+.studentName {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+  text-transform: uppercase;
+}
+
+.studentDesig {
+  font-size: 0.8rem;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.scoreBadge {
+  position: absolute;
+  bottom: -15px;
+  background-color: var(--primary-dark-blue);
+  color: var(--primary-white);
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 2px solid var(--primary-white);
+}
+
+.honoringBanner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: var(--primary-dark-blue);
+  color: var(--primary-white);
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+@media (min-width: 768px) {
+  .honoringBanner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.bannerText h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.bannerText p {
+  opacity: 0.85;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.trophyIcon {
+  color: var(--primary-yellow);
+}
