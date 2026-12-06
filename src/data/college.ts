@@ -28,7 +28,7 @@ export const features = [
   'Opportunity for all-round development',
   'Co-education',
   'Experienced, dedicated and efficient faculty',
-  'Low fee structure',
+  'Affordable fee structure',
   'Sports, games and extra-curricular activities through clubs and associations',
   'Best performing NSS unit',
   'In-campus counselling by qualified persons',
