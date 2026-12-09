@@ -83,3 +83,14 @@ ul {
 .spin {
   animation: spin 1s linear infinite;
 }
+
+/* ---- Phone layout (desktop 1280px+ is not affected) ---- */
+@media (max-width: 1231px) {
+  .container.section-padding { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (max-width: 768px) {
+  .section-padding { padding-top: 2.25rem; padding-bottom: 2.25rem; }
+  .section-title { font-size: 1.7rem; margin-bottom: 1.25rem; }
+  .btn { padding: 0.7rem 1.25rem; }
+  img { max-width: 100%; }
+}

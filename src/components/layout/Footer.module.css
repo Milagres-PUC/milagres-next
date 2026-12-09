@@ -120,3 +120,5 @@
   font-size: 0.9rem;
   opacity: 0.8;
 }
+
+@media (max-width: 768px) { .footer { padding-top: 2.25rem; } .footerContainer { gap: 1.75rem; margin-bottom: 1.5rem; } }

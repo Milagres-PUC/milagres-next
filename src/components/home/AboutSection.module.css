@@ -49,3 +49,5 @@
     line-height: 1.5;
   }
 }
+
+@media (max-width: 768px) { .aboutSection { padding: 2.25rem 0; } .aboutTitle { font-size: 1.6rem; margin-bottom: 1.25rem; } .aboutContent { margin-bottom: 1.5rem; } }

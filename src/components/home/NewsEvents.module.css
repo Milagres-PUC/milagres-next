@@ -133,3 +133,5 @@
   color: var(--text-dark);
   font-weight: 600;
 }
+
+@media (max-width: 768px) { .newsSection { padding: 2.25rem 0; } .columnHeader, .columnHeaderBlue { margin-bottom: 1rem; } }

@@ -10,10 +10,10 @@ export const metadata: Metadata = {
   description: "Better Education for Better World",
 };
 
-// Always show the full desktop layout, even on phones.
+// Real responsive layout: phones get the phone layout, desktops are unchanged.
 export const viewport: Viewport = {
-  width: 1280,
-  initialScale: 0.1,
+  width: 'device-width',
+  initialScale: 1,
 };
 
 export default function RootLayout({

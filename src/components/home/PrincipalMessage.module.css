@@ -143,3 +143,5 @@
     right: -10px;
   }
 }
+
+@media (max-width: 768px) { .principalSection { padding: 2.25rem 0; } }

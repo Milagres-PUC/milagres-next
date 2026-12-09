@@ -13,3 +13,5 @@
   .badge { width: 180px; height: 180px; }
   .percent { font-size: 2.7rem; }
 }
+
+@media (max-width: 768px) { .section { padding: 2.25rem 0; } .title { margin-bottom: 1.25rem; } .caption { margin-top: 1rem; font-size: 1rem; } }
