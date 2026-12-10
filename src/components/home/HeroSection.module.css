@@ -1,58 +1,45 @@
 .heroSection {
   position: relative;
-  min-height: min(85vh, 700px);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
   color: var(--primary-white);
-  isolation: isolate;
+  background: #fff;
 }
 
-.bgWrapper {
-  position: absolute;
-  top: 0;
-  left: 0;
+/* Photo area: the whole photo is visible, the words sit in a small strip at the bottom corner. */
+.photoFrame {
+  position: relative;
   width: 100%;
-  height: 100%;
-  z-index: -2;
+  height: min(56.25vw, 720px);
+  min-height: 260px;
+  overflow: hidden;
 }
 
-.overlay {
+.caption {
   position: absolute;
-  top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.5));
-  /* Dark overlay gradient */
-  z-index: 1;
-}
-
-.heroContent {
-  padding-bottom: 8rem;
-  padding-top: 6rem;
+  bottom: 0;
+  z-index: 4;
+  max-width: 78%;
+  padding: 0.7rem 1.1rem 0.8rem 1.4rem;
+  background: rgba(3, 7, 60, 0.62);
+  border-top-right-radius: 10px;
+  zoom: calc(var(--uiz, 1) * 0.55);
 }
 
 .heroTitle {
   color: #FFFFFF;
-  font-size: 3.5rem;
+  font-size: 1.5rem;
   font-weight: 800;
   line-height: 1.2;
-  margin-bottom: 1rem;
+  margin: 0 0 0.2rem;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
 .heroSubtitle {
   color: #FFFFFF;
-  font-size: 1.2rem;
-  margin-bottom: 2rem;
-  opacity: 0.9;
-}
-
-.ctaBtn {
-  font-size: 1.1rem;
-  padding: 0.8rem 2rem;
+  font-size: 0.95rem;
+  margin: 0;
+  opacity: 0.92;
 }
 
 .scholarshipCards {
@@ -63,13 +50,7 @@
 
 
 @media (min-width: 768px) {
-  .scholarshipCards {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .heroContent {
-    padding-bottom: 10rem;
-  }
+  .scholarshipCards { grid-template-columns: repeat(3, 1fr); }
 }
 
 .card {
@@ -91,30 +72,22 @@
 }
 
 .cardRed {
-  background-color: rgba(179, 1, 1, 0.85);
+  background-color: #b30101;
   /* Primary Red with opacity */
 }
 
 .cardBlue {
-  background-color: rgba(3, 7, 60, 0.85);
+  background-color: #03073c;
   /* Primary Dark Blue with opacity */
 }
 
 .cardYellow {
-  background-color: rgba(255, 247, 25, 0.85);
+  background-color: #fff719;
   /* Primary Yellow with opacity */
   color: var(--text-dark);
   /* Dark text for yellow card */
 }
 
-@media (max-width: 768px) {
-  .heroSection {
-    min-height: 70vh;
-  }
-  .heroTitle {
-    font-size: 2.5rem;
-  }
-}
 
 .announcementBar {
   background-color: var(--primary-yellow, #fff719);
@@ -157,10 +130,4 @@
 .separator {
   margin: 0 1rem;
   color: rgba(0, 0, 0, 0.4);
-}
-@media (max-width: 768px) {
-  .heroContent { padding-top: 2.5rem; padding-bottom: 2.5rem; }
-  .heroTitle { font-size: 2.1rem; margin-bottom: 0.6rem; }
-  .heroSubtitle { font-size: 1rem; margin-bottom: 1.25rem; }
-  .heroSection { min-height: 60vh; }
 }

@@ -8,13 +8,19 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Milagres PU College",
   description: "Better Education for Better World",
+  // Written after Next's own viewport tag, so this one (no initial-scale) is the one the phone uses.
+  other: { viewport: "width=1280" },
 };
 
-// Real responsive layout: phones get the phone layout, desktops are unchanged.
+// Show the full desktop layout on phones, fitted to the screen width.
 export const viewport: Viewport = {
-  width: 'device-width',
-  initialScale: 1,
+  width: 1280,
+  initialScale: undefined,
 };
+
+// On a phone the 1280px page is shrunk to fit, so small interface parts (popup close button,
+// chat button) are enlarged by this factor to look normal-sized. Laptops and desktops get 1.
+const fitScript = `(function(){try{var w=window.screen.width;if(w&&w<1280){document.documentElement.style.setProperty('--uiz',(1280/w).toFixed(3))}}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -22,8 +28,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
+        <script dangerouslySetInnerHTML={{ __html: fitScript }} />
         <ClientLayoutWrapper>
           {children}
         </ClientLayoutWrapper>

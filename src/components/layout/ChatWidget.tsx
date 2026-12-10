@@ -1,7 +1,8 @@
 "use client";
 
 import { useRef, useState, useEffect } from 'react';
-import { MessageCircle, X, Send } from 'lucide-react';
+import Image from 'next/image';
+import { X, Send } from 'lucide-react';
 import { college, combos } from '@/data/college';
 import styles from './ChatWidget.module.css';
 
@@ -55,7 +56,7 @@ export default function ChatWidget() {
       {open && (
         <div className={styles.panel} role="dialog" aria-label="Chat helper">
           <div className={styles.head}>
-            <span>Ask Milagres</span>
+            <span className={styles.title}><Image src="/images/branding/logo.jpg" alt="" width={32} height={40} className={styles.headLogo} />Ask Milagres</span>
             <button onClick={() => setOpen(false)} aria-label="Close chat"><X size={20} /></button>
           </div>
           <div className={styles.body}>
@@ -68,7 +69,7 @@ export default function ChatWidget() {
           </form>
         </div>
       )}
-      <button className={styles.fab} onClick={() => setOpen((o) => !o)} aria-label="Open chat helper"><MessageCircle size={26} /></button>
+      <button className={styles.fab} onClick={() => setOpen((o) => !o)} aria-label="Open chat helper"><Image src="/images/branding/logo.jpg" alt="" width={46} height={57} className={styles.fabLogo} priority={false} /></button>
     </>
   );
 }

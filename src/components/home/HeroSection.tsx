@@ -4,19 +4,12 @@ import HeroSlideShow from './HeroSlideShow';
 export default function HeroSection() {
   return (
     <section className={styles.heroSection}>
-      <div className={styles.bgWrapper}>
+      <div className={styles.photoFrame}>
         <HeroSlideShow />
-        <div className={styles.overlay}></div>
-      </div>
-
-
-
-      <div className={`container ${styles.heroContent}`}>
-        <h1 className={styles.heroTitle}>
-          CREATE<br />BRIGHT FUTURES<br />TODAY
-        </h1>
-        <p className={styles.heroSubtitle}>Better Education for better world</p>
-
+        <div className={styles.caption}>
+          <h1 className={styles.heroTitle}>Create Bright Futures Today</h1>
+          <p className={styles.heroSubtitle}>Better Education for better world</p>
+        </div>
       </div>
 
       <div className={styles.scholarshipCards}>
